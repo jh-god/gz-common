@@ -1,16 +1,24 @@
-# Gazebo Common : AV, Graphics, Events, and much more.
+# Gazebo Fortress 16-bit Heightmap Support
+
+![Gazebo Fortress](https://img.shields.io/badge/Gazebo-Fortress-orange)
+![Heightmap](https://img.shields.io/badge/Heightmap-16--bit%20grayscale-blue)
+![Ignition Common](https://img.shields.io/badge/ignition--common-4.8.1-green)
+
+> [!IMPORTANT]
+> This fork enables single-channel **16-bit grayscale PNG heightmaps** in
+> **Gazebo Fortress**, avoiding the `Image: Coordinates out of range` errors
+> produced by `ignition-common4`.
+
+See the
+**[build and usage instructions](FORTRESS_16BIT_PATCH.md)**
+for compatibility details, installation, activation, and limitations.
+
+---
+
+## Upstream project: Gazebo Common
 
 **Maintainer:** nate AT openrobotics DOT org
 
-# Fortress 16-bit heightmap patch
-
-This fork contains a targeted Gazebo Fortress workaround for loading
-single-channel 16-bit PNG heightmaps. See
-[FORTRESS_16BIT_PATCH.md](FORTRESS_16BIT_PATCH.md) for compatibility,
-build, and usage instructions.
-
----
----
 [![GitHub open issues](https://img.shields.io/github/issues-raw/gazebosim/gz-common.svg)](https://github.com/gazebosim/gz-common/issues)
 [![GitHub open pull requests](https://img.shields.io/github/issues-pr-raw/gazebosim/gz-common.svg)](https://github.com/gazebosim/gz-common/pulls)
 [![Discourse topics](https://img.shields.io/discourse/https/community.gazebosim.org/topics.svg)](https://community.gazebosim.org)
