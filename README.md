@@ -8,7 +8,6 @@ This fork contains a targeted Gazebo Fortress workaround for loading
 single-channel 16-bit PNG heightmaps. See
 [FORTRESS_16BIT_PATCH.md](FORTRESS_16BIT_PATCH.md) for compatibility,
 build, and usage instructions.
----
 
 ---
 ---
