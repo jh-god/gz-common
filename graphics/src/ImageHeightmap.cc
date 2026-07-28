@@ -116,5 +116,10 @@ unsigned int ImageHeightmap::Width() const
 //////////////////////////////////////////////////
 float ImageHeightmap::MaxElevation() const
 {
+  if (this->img.PixelFormat() ==
+      ignition::common::Image::PixelFormatType::L_INT16)
+  {
+    return 1.0f;
+  }
   return this->img.MaxColor().R();
 }
