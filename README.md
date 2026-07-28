@@ -2,6 +2,13 @@
 
 **Maintainer:** nate AT openrobotics DOT org
 
+## Fortress 16-bit heightmap patch
+
+This fork contains a targeted Gazebo Fortress workaround for loading
+single-channel 16-bit PNG heightmaps. See
+[FORTRESS_16BIT_PATCH.md](FORTRESS_16BIT_PATCH.md) for compatibility,
+build, and usage instructions.
+
 [![GitHub open issues](https://img.shields.io/github/issues-raw/gazebosim/gz-common.svg)](https://github.com/gazebosim/gz-common/issues)
 [![GitHub open pull requests](https://img.shields.io/github/issues-pr-raw/gazebosim/gz-common.svg)](https://github.com/gazebosim/gz-common/pulls)
 [![Discourse topics](https://img.shields.io/discourse/https/community.gazebosim.org/topics.svg)](https://community.gazebosim.org)
